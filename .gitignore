@@ -1,0 +1,5 @@
+picard_openmp
+picard_pthreads
+picard_mpi_c
+picard_mpi_large
+*.o
